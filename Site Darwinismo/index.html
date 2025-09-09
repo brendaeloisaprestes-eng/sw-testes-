@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darwinismo Social</title>
+
+  <!-- Fonte moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet" />
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- AOS (animações ao rolar) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <!-- TimelineJS -->
+  <link rel="stylesheet" href="https://cdn.knightlab.com/libs/timeline3/latest/css/timeline.css" />
+</head>
+<body>
+  <header data-aos="fade-down">
+    <h1>Darwinismo Social</h1>
+    <p>Uma visão histórica e crítica</p>
+  </header>
+
+  <main>
+    <section class="intro" data-aos="fade-up">
+      <h2>O que foi o Darwinismo Social?</h2>
+      <p>
+        O Darwinismo Social foi uma teoria sociopolítica surgida no século XIX, inspirada pelas ideias de Charles Darwin sobre evolução e seleção natural.
+        Foi utilizada para justificar desigualdades sociais, racismo e colonialismo, defendendo a ideia de que apenas os mais "fortes" sobreviveriam na sociedade.
+      </p>
+    </section>
+
+    <section class="gallery" data-aos="zoom-in">
+      <h2>Galeria de Imagens</h2>
+      <div id="imageContainer" class="image-container">
+        <img src="https://m.media-amazon.com/images/I/71IIZESq-uL._SY342_.jpg" alt="Capa de A Origem das Espécies">
+    <img src="https://thf.bing.com/th/id/OIP.VTgXqUae0zP3yn3RKkRrygHaEK?w=306&h=180&c=7&r=0&o=7&cb=thfc1&pid=1.7&rm=3" alt="Congresso de Eugenia">
+    <img src="https://thf.bing.com/th/id/OIP.zu5fmqPDgQoU89MajBkljgHaE_?w=260&h=180&c=7&r=0&o=7&cb=thfc1&pid=1.7&rm=3" alt="Charles Darwin">
+
+      </div>
+    </section>
+
+    <section class="http-methods" data-aos="fade-left">
+      <div class="buttons">
+        <button onclick="getImages()"> GET (Obter Imagens)</button>
+        <button onclick="postImage()"> POST (Adicionar Imagem)</button>
+        <button onclick="putImages()"> PUT (Substituir Todas)</button>
+        <button onclick="patchImage()"> PATCH (Editar Parcialmente)</button>
+        <button onclick="deleteImage()"> DELETE (Excluir Imagem)</button>
+      </div>
+    </section>
+
+    <section class="timeline" data-aos="fade-right">
+      <h2>Linha do Tempo Interativa</h2>
+      <div id="timeline-embed" style="width: 100%; height: 600px;"></div>
+    </section>
+  </main>
+
+  <!-- Bibliotecas JS -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.knightlab.com/libs/timeline3/latest/js/timeline.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="script.js"></script>
+
+
+  <!-- Script personalizado -->
+  <script src="script.js"></script>
+
+  <!-- Inicialização do AOS -->
+  <script>
+    AOS.init();
+  </script>
+
+  <!-- Inicialização da TimelineJS com dados embutidos -->
+  <script>
+    const timelineData = {
+      title: {
+        text: {
+          headline: "Darwinismo Social",
+          text: "Principais marcos históricos e críticos"
+        }
+      },
+      events: [
+        {
+          start_date: { year: "1859" },
+          text: {
+            headline: "Publicação de A Origem das Espécies",
+            text: "Charles Darwin publica <em>A Origem das Espécies</em>, obra que inspira interpretações sociais equivocadas sobre evolução."
+          },
+          media: {
+            url: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Origin_of_Species_title_page.jpg",
+            caption: "Capa original do livro de Darwin"
+          }
+        },
+        {
+          start_date: { year: "1870" },
+          text: {
+            headline: "Herbert Spencer aplica a teoria da evolução à sociedade",
+            text: "Spencer populariza o conceito de 'sobrevivência do mais apto', aplicando ideias darwinistas ao contexto social."
+          }
+        },
+        {
+          start_date: { year: "1880" },
+          text: {
+            headline: "Justificativas para imperialismo e racismo",
+            text: "Durante o século XIX, o Darwinismo Social é usado para legitimar práticas coloniais e teorias racistas."
+          }
+        },
+        {
+          start_date: { year: "1920" },
+          text: {
+            headline: "Movimentos eugenistas adotam o Darwinismo Social",
+            text: "No início do século XX, ideias de seleção social influenciam políticas eugenistas em diversos países."
+          },
+          media: {
+            url: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Eugenics_congress_logo.jpg",
+            caption: "Símbolo do Congresso Internacional de Eugenia"
+          }
+        },
+        {
+          start_date: { year: "1945" },
+          text: {
+            headline: "Críticas éticas após a Segunda Guerra Mundial",
+            text: "Após os horrores da guerra, o Darwinismo Social perde força e passa a ser amplamente criticado."
+          },
+          media: {
+            url: "https://upload.wikimedia.org/wikipedia/commons/5/5e/WWII_end.jpg",
+            caption: "Fim da guerra e reavaliação de teorias sociais"
+          }
+        }
+      ]
+    };
+
+    window.timeline = new TL.Timeline('timeline-embed', timelineData);
+  </script>
+</body>
+</html>

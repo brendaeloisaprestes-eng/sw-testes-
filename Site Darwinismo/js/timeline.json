@@ -1,0 +1,57 @@
+{
+  "title": {
+    "text": {
+      "headline": "Darwinismo Social",
+      "text": "Principais marcos históricos e críticos"
+    }
+  },
+  "events": [
+    {
+      "start_date": { "year": "1859" },
+      "text": {
+        "headline": "Publicação de A Origem das Espécies",
+        "text": "Charles Darwin publica <em>A Origem das Espécies</em>, obra que inspira interpretações sociais equivocadas sobre evolução."
+      },
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Origin_of_Species_title_page.jpg",
+        "caption": "Capa original do livro de Darwin"
+      }
+    },
+    {
+      "start_date": { "year": "1870" },
+      "text": {
+        "headline": "Herbert Spencer aplica a teoria da evolução à sociedade",
+        "text": "Spencer populariza o conceito de 'sobrevivência do mais apto', aplicando ideias darwinistas ao contexto social."
+      }
+    },
+    {
+      "start_date": { "year": "1880" },
+      "text": {
+        "headline": "Justificativas para imperialismo e racismo",
+        "text": "Durante o século XIX, o Darwinismo Social é usado para legitimar práticas coloniais e teorias racistas."
+      }
+    },
+    {
+      "start_date": { "year": "1920" },
+      "text": {
+        "headline": "Movimentos eugenistas adotam o Darwinismo Social",
+        "text": "No início do século XX, ideias de seleção social influenciam políticas eugenistas em diversos países."
+      },
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Eugenics_congress_logo.jpg",
+        "caption": "Símbolo do Congresso Internacional de Eugenia"
+      }
+    },
+    {
+      "start_date": { "year": "1945" },
+      "text": {
+        "headline": "Críticas éticas após a Segunda Guerra Mundial",
+        "text": "Após os horrores da guerra, o Darwinismo Social perde força e passa a ser amplamente criticado."
+      },
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/WWII_end.jpg",
+        "caption": "Fim da guerra e reavaliação de teorias sociais"
+      }
+    }
+  ]
+}
